@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#10110f" />
+  <meta name="description" content="PULSO — um espaço calmo para entrar no ritmo. Timer de foco com paisagem viva e som generativo." />
+  <title>PULSO — encontre seu ritmo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="PULSO, início"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>PULSO</span></a>
+      <div class="top-meta"><span class="live-dot"></span><span>UM ESPAÇO PARA VOCÊ</span></div>
+      <button class="icon-button sound-toggle" type="button" aria-label="Ativar som" aria-pressed="false" title="Som ambiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="intro"><p class="eyebrow"><span class="eyebrow-line"></span>MENOS PRESSA. MAIS PRESENÇA.</p><h1>Encontre<br />seu <em>ritmo.</em></h1><p class="subhead">Um espaço calmo para fazer uma coisa de cada vez.</p></div>
+      <div class="scene" aria-hidden="true">
+        <div class="scene-grain"></div><div class="sun"></div>
+        <div class="starfield"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="mountain mountain-back"></div><div class="mountain mountain-mid"></div><div class="mountain mountain-front"></div>
+        <div class="scene-caption"><span>01 — SILÊNCIO DOURADO</span><span class="caption-divider"></span><span>AGORA, AQUI</span></div>
+      </div>
+      <div class="workspace">
+        <div class="timer-card">
+          <div class="timer-head"><div class="mode-tabs" role="group" aria-label="Modo do timer"><button class="mode-tab active" type="button" data-mode="focus" aria-pressed="true">Foco</button><button class="mode-tab" type="button" data-mode="short" aria-pressed="false">Pausa curta</button><button class="mode-tab" type="button" data-mode="long" aria-pressed="false">Pausa longa</button></div><button class="icon-button reset-button" type="button" aria-label="Reiniciar timer" title="Reiniciar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2.64-6.36L3 8"/><path d="M3 3v5h5"/></svg></button></div>
+          <div class="timer-body"><div class="timer-ring"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="ring-track" cx="120" cy="120" r="108"/><circle class="ring-progress" cx="120" cy="120" r="108"/></svg><div class="timer-readout"><span class="time" aria-live="off">25:00</span><span class="timer-label">PRONTO PARA COMEÇAR</span></div></div></div>
+          <div class="timer-controls"><button class="start-button" type="button"><span class="play-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 3.5 12 8l-7 4.5v-9Z"/></svg></span><span class="start-label">Começar foco</span></button><p class="session-count"><span class="session-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b class="sessions">0</b> sessões hoje</span></p></div>
+        </div>
+        <aside class="note"><span class="note-spark" aria-hidden="true">✳</span><p>“A atenção é a forma mais rara<br class="desktop-break" /> e pura de generosidade.”</p><span class="note-author">— SIMONE WEIL</span></aside>
+      </div>
+    </section>
+    <footer class="footer"><span>FEITO PARA O SEU AGORA</span><span class="footer-center"><i></i>RESPIRE. VOCÊ TEM TEMPO.</span><a href="https://github.com" target="_blank" rel="noreferrer" aria-label="Abrir GitHub">FEITO COM CALMA <span aria-hidden="true">↗</span></a></footer>
+  </main>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
